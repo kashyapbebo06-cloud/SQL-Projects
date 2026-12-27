@@ -1,1 +1,1 @@
-# SQL-Projects TATA 1MG
+# SQL-Projects
